@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coloring Book - Demon</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+        .nav {
+            margin-bottom: 20px;
+        }
+        .nav a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 16px;
+            padding: 10px 20px;
+            border: 2px solid #667eea;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        .nav a:hover {
+            background: #667eea;
+            color: white;
+        }
+        @media print {
+            .nav {
+                display: none;
+            }
+        }
+        .page {
+            width: 8.5in;
+            height: 11in;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 0.5in;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        h1 {
+            margin: 0 0 20px 0;
+            font-size: 24px;
+            color: #333;
+            text-align: center;
+        }
+        svg {
+            width: 100%;
+            height: auto;
+            max-height: 9in;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">← Back to Index</a>
+    </div>
+    <div class="page">
+        <h1>Coloring Book - Demon</h1>
+        <svg viewBox="0 0 600 700" xmlns="http://www.w3.org/2000/svg">
+            <!-- Head -->
+            <ellipse cx="300" cy="320" rx="120" ry="150" fill="none" stroke="black" stroke-width="5"/>
+            
+            <!-- Horns -->
+            <path d="M 240 200 Q 220 150 230 100 Q 240 60 260 80 Q 270 100 265 130 Q 260 160 250 190" fill="none" stroke="black" stroke-width="4"/>
+            <path d="M 240 200 Q 235 180 240 160 Q 245 140 250 150 Q 255 160 252 180 Q 250 190 245 200" fill="none" stroke="black" stroke-width="2"/>
+            
+            <path d="M 360 200 Q 380 150 370 100 Q 360 60 340 80 Q 330 100 335 130 Q 340 160 350 190" fill="none" stroke="black" stroke-width="4"/>
+            <path d="M 360 200 Q 365 180 360 160 Q 355 140 350 150 Q 345 160 348 180 Q 350 190 355 200" fill="none" stroke="black" stroke-width="2"/>
+            
+            <!-- Eyes -->
+            <ellipse cx="270" cy="300" rx="25" ry="35" fill="none" stroke="black" stroke-width="4"/>
+            <ellipse cx="330" cy="300" rx="25" ry="35" fill="none" stroke="black" stroke-width="4"/>
+            <ellipse cx="270" cy="300" rx="18" ry="25" fill="black"/>
+            <ellipse cx="330" cy="300" rx="18" ry="25" fill="black"/>
+            <ellipse cx="275" cy="295" rx="6" ry="10" fill="white"/>
+            <ellipse cx="335" cy="295" rx="6" ry="10" fill="white"/>
+            <circle cx="278" cy="293" r="3" fill="black"/>
+            <circle cx="338" cy="293" r="3" fill="black"/>
+            
+            <!-- Eyebrows -->
+            <path d="M 240 270 Q 270 260 290 270" fill="none" stroke="black" stroke-width="4"/>
+            <path d="M 310 270 Q 330 260 360 270" fill="none" stroke="black" stroke-width="4"/>
+            <path d="M 240 270 Q 250 265 260 270" fill="none" stroke="black" stroke-width="2"/>
+            <path d="M 340 270 Q 350 265 360 270" fill="none" stroke="black" stroke-width="2"/>
+            
+            <!-- Nose -->
+            <ellipse cx="300" cy="340" rx="12" ry="20" fill="none" stroke="black" stroke-width="3"/>
+            <path d="M 288 340 Q 300 350 312 340" fill="none" stroke="black" stroke-width="1"/>
+            
+            <!-- Mouth with fangs -->
+            <path d="M 280 370 Q 300 380 320 370" fill="none" stroke="black" stroke-width="3"/>
+            <path d="M 280 370 Q 290 375 300 373 Q 310 375 320 370" fill="none" stroke="black" stroke-width="2"/>
+            <polygon points="275,370 270,385 280,375" fill="none" stroke="black" stroke-width="3"/>
+            <polygon points="325,370 330,385 320,375" fill="none" stroke="black" stroke-width="3"/>
+            <line x1="270" y1="385" x2="270" y2="395" stroke="black" stroke-width="2"/>
+            <line x1="330" y1="385" x2="330" y2="395" stroke="black" stroke-width="2"/>
+            
+            <!-- Facial details -->
+            <path d="M 250 320 Q 270 315 290 320" fill="none" stroke="black" stroke-width="2"/>
+            <path d="M 310 320 Q 330 315 350 320" fill="none" stroke="black" stroke-width="2"/>
+            <path d="M 260 350 Q 280 345 300 350 Q 320 345 340 350" fill="none" stroke="black" stroke-width="1"/>
+            
+            <!-- Neck -->
+            <ellipse cx="300" cy="480" rx="45" ry="65" fill="none" stroke="black" stroke-width="4"/>
+            
+            <!-- Shoulders/collar -->
+            <path d="M 255 500 Q 240 540 230 580" fill="none" stroke="black" stroke-width="4"/>
+            <path d="M 345 500 Q 360 540 370 580" fill="none" stroke="black" stroke-width="4"/>
+            <path d="M 230 580 Q 300 590 370 580" fill="none" stroke="black" stroke-width="3"/>
+            
+            <!-- Decorative elements -->
+            <ellipse cx="300" cy="520" rx="50" ry="25" fill="none" stroke="black" stroke-width="3"/>
+            <ellipse cx="300" cy="520" rx="35" ry="18" fill="none" stroke="black" stroke-width="2"/>
+            <polygon points="300,505 295,500 305,500" fill="none" stroke="black" stroke-width="2"/>
+            <polygon points="300,535 295,540 305,540" fill="none" stroke="black" stroke-width="2"/>
+            
+            <!-- Spikes/details on head -->
+            <polygon points="200,280 190,260 210,270" fill="none" stroke="black" stroke-width="2"/>
+            <polygon points="400,280 410,260 390,270" fill="none" stroke="black" stroke-width="2"/>
+            <polygon points="220,250 215,235 225,240" fill="none" stroke="black" stroke-width="1"/>
+            <polygon points="380,250 385,235 375,240" fill="none" stroke="black" stroke-width="1"/>
+        </svg>
+    </div>
+</body>
+</html>
+
